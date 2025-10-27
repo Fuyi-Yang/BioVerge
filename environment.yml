@@ -1,0 +1,49 @@
+name: bioverge
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - pip
+  # scientific
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - pyarrow
+  - matplotlib
+  - jupyterlab
+  - tqdm
+  - sphinx
+  - pytorch
+  - tokenizers
+  - transformers
+  - sentencepiece
+  - safetensors
+  - tiktoken
+  - pydantic
+  - pydantic-core
+  - orjson
+  - fastapi
+  - uvicorn
+  - sqlalchemy
+  - psutil
+  - python-dotenv
+  - xlrd
+  - biopython
+  - librosa
+  - networkx
+  - pip:
+      - openai
+      - langchain
+      - langchain-community
+      - langchain-core
+      - langchain-openai
+      - langchain-text-splitters
+      - vllm
+      - gguf
+      - rank-bm25
+      - gpustat
+      - requests
+      - ray
+
